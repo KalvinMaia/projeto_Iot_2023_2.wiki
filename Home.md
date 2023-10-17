@@ -1,1 +1,1 @@
-Welcome to the projeto_Iot_2023_2 wiki!
+Página inicial dos projetos de Introdução a IoT. Códigos dos testes e das práticas estarão disponíveis aqui.
